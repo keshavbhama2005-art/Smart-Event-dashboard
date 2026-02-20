@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smrt Event Dashboard</title>
+    <style>
+        #why{
+            width: 300px;
+            height: 470px;
+            background-color: white;
+            border-radius: 20px;
+            margin-left: calc(100% - 50% - 300px);
+        }
+        h2{
+            margin-top: 2%;
+            margin-left: 20px;
+        }
+        #event-name{
+            margin-top: 2%;
+            margin-left: 20px;
+        }   
+        #event-date{
+           margin-top: 2%;
+           margin-left: 20px;
+        }
+        #event-category{
+            margin-top: 2%;
+            margin-left: 20px;
+        }
+        #event-description{
+            margin-top: 2%;
+            margin-left: 20px;
+        }
+        button{
+            color: white;
+             background: linear-gradient(to right, #ff7e5f, #feb47b);
+             border: none;
+             border-radius: 5px;
+             cursor: pointer;
+        }
+        button:hover{
+            background: linear-gradient(to right, #feb47b, #ff7e5f);
+        }
+        button:active{
+          transform: scale(0.95);
+        }
+            #events-list{
+                width: 500px;
+                height: 470px;
+                background-color: white;
+                border-radius: 20px;
+                margin-left: calc(100% - 50% + 20px);
+                margin-top: -470px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+            h3{
+            margin-top: 2%;
+            margin-left: 20px;
+        }
+        .box12234{
+                  position: relative;
+       
+        text-align: center;
+       
+      
+        justify-content: center;  
+        }
+        .content-view{
+            width: 90%;
+            height: 300px;
+            margin: 20px auto;
+            border-radius: 10px;
+        }   
+    </style>
+</head>
+<h1 style="text-align: center; color:white;"> 🎯 SMART EVENT DASHBOARD </h1>
+<body style = "background-color:rgb(101, 239, 244);">
+<form> <div class="box12234" id="why"><br>
+    <h2 style="color: rgb(125, 133, 242);">Add New Event</h2>
+    <label for="event-name" style="margin-left: 20px;">Event Name:</label>
+    <input type="text" id="event-name" name="event-name" style="width: calc(100% - 60px); height: 20px; border-radius: 5px; border: 1px solid #ccc;">
+   <br><br> <label for="event-date" style="margin-left: 20px;">Event Date:</label>
+    <input type="date" id="event-date" name="event-date" style="width: calc(100% - 60px); height: 20px; border-radius: 5px; border: 1px solid #ccc;">
+   <br><br> <label for="event-category" style="margin-left: 20px;">Category:</label>
+    <select id="event-category" name="event-category" style="width: calc(100% - 60px); height: 20px; border-radius: 5px; border: 1px solid #ccc;">
+       <option value="">--</option>
+        <option value="workshop">Workshop</option>
+        <option value="webinar">Webinar</option>
+        <option value="conference">Conference</option>
+        <option value="meetup">Meetup</option>
+        <option value="other">Other</option>
+    </select>
+    <br><br><label for="event-description" style="margin-left: 20px;">Description:</label>
+    <input type="text" id="event-description" name="event-description" style="height: 90px; width: calc(100% - 60px); border-radius: 5px; border: 1px solid #ccc;">
+    <button class="btn1" style="display: block; margin: 20px auto; padding: 10px 100px; color: white; border: none; border-radius: 5px; cursor: pointer;">Add Event</button>
+</div>
+</form>
+<div class="box12234" id="events-list"><br> 
+<h3 style="color: rgb(125, 133, 242); font-size: 1.5em;">Upcoming Events</h3>
+<button class="btn2" style="display: block; margin: 20px auto; padding: 10px 100px; color: white; border: none; border-radius: 5px; cursor: pointer;">Clear All Events</button>
+<div class = "content-view" style="border: 1px solid rgb(224, 216, 216);">
+    <p style="margin: 10px; color: rgb(222, 222, 226);">No upcoming events</p>
+
+</div>
+</div>
+
+</body>
+</html>
+
+<script src="FILE.js"></script>
